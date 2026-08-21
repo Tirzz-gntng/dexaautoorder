@@ -1,0 +1,9 @@
+{
+  "name": "blocky-store",
+  "version": "1.0.0",
+  "description": "Blocky Store - mobile-first digital product shop for Pterodactyl",
+  "main": "server.js",
+  "scripts": {"start":"node server.js"},
+  "engines": {"node": ">=18"},
+  "dependencies": {"express":"^4.21.2"}
+}
